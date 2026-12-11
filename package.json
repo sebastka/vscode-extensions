@@ -30,7 +30,7 @@
     "format:check": "prettier --check ."
   },
   "devDependencies": {
-    "prettier": "3.10.1"
+    "prettier": "3.10.2"
   },
   "allowScripts": {
     "esbuild": false,
